@@ -1,0 +1,12 @@
+{
+  "name": "spine-care-physiotherapy",
+  "version": "1.0.0",
+  "description": "Spine Care Physiotherapy Quetta",
+  "scripts": {
+    "build": "echo \"No build step needed for static HTML site\"",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
